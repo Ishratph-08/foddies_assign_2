@@ -1,0 +1,30 @@
+*{
+    margin: 0 px;
+    padding: 0 px;
+    box-sizing: border-box;
+}
+body{
+    background-color:#F3FCF7;
+    margin: 50px 100px 50px 120px;
+} 
+.header{
+    
+    display:flex;
+    justify-content: space-between;
+    
+    
+   
+} 
+.sub-menu{
+    display:flex;
+    list-style: none;
+    gap: 30px;
+
+}
+.sub-menu>li>a{
+    text-decoration: none;
+  
+}
+.header> li>a {
+    
+}
